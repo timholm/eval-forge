@@ -1,0 +1,17 @@
+# eval-forge
+
+> Statistically rigorous evaluation harness for agentic AI systems.
+
+## Docs
+
+- [README](README.md): Overview, install, usage, API reference
+- [SPEC](SPEC.md): Original requirements, research papers, reference repos
+
+## Source Files
+
+- [internal/stats/passatk.go](internal/stats/passatk.go): Unbiased pass@k estimator, pass^k coverage metric, and IQM (Interquartile Mean)
+- [internal/stats/confidence.go](internal/stats/confidence.go): Wilson score confidence intervals, normal CDF/quantile, PassAtKCI with CI
+- [internal/stats/bootstrap.go](internal/stats/bootstrap.go): Percentile bootstrap resampling and CIs for mean and pass@k
+- [internal/stats/power.go](internal/stats/power.go): Power analysis, Cohen's h, two-proportion z-test, and CompareRuns verdict engine
+- [internal/storage/models.go](internal/storage/models.go): Run, Task, Trial, and RunSummary data model definitions
+- [internal/storage/sqlite.go](internal/storage/sqlite.go): SQLite-backed store with schema migration, CRUD, and RunSummaryFor aggregation
